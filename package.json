@@ -1,0 +1,53 @@
+{
+  "name": "@syzygy-pqc/lunanet-bpv7-pqc",
+  "version": "1.0.0",
+  "description": "Zero-dependency Apache-2.0 CCSDS USLP / DTN Bundle Protocol v7 (BPV7) Post-Quantum Optical Relay Framing SDK & CLI (CNSA 2.0 ML-KEM-1024 + ML-DSA-87 + AES-256-GCM <0.01% overhead vs -76.77 dB PLOB-dead cislunar QKD).",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Syzygy Holdings B.V. & Syzygy Defense, Inc.",
+  "homepage": "https://github.com/arrowv14342492abdoul-ship-it/syzygy-lunanet-bpv7-pqc#readme",
+  "bugs": {
+    "url": "https://github.com/arrowv14342492abdoul-ship-it/syzygy-lunanet-bpv7-pqc/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/arrowv14342492abdoul-ship-it/syzygy-lunanet-bpv7-pqc.git"
+  },
+  "bin": {
+    "lunanet-bpv7-pqc": "./bin/lunanet-bpv7-pqc.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "README.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "pqc",
+    "cislunar",
+    "lunanet",
+    "esa-moonlight",
+    "bpv7",
+    "ccsds",
+    "ml-kem-1024",
+    "ml-dsa-87",
+    "cnsa-2.0",
+    "optical-relay",
+    "pnt"
+  ],
+  "scripts": {
+    "test": "node --test test/lunanetBpv7Pqc.test.mjs",
+    "selftest": "node bin/lunanet-bpv7-pqc.mjs selftest"
+  },
+  "dependencies": {},
+  "publishConfig": {
+    "access": "public"
+  }
+}
