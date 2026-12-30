@@ -1,7 +1,7 @@
 {
   "name": "@syzygy-pqc/lunanet-bpv7-pqc",
-  "version": "1.0.0",
-  "description": "Zero-dependency Apache-2.0 CCSDS USLP / DTN Bundle Protocol v7 (BPV7) Post-Quantum Optical Relay Framing SDK & CLI (CNSA 2.0 ML-KEM-1024 + ML-DSA-87 + AES-256-GCM <0.01% overhead vs -76.77 dB PLOB-dead cislunar QKD).",
+  "version": "1.1.0",
+  "description": "Apache-2.0 RFC 9171 (BPv7) + RFC 9172 (BPSec) + RFC 8949 CBOR Post-Quantum Optical Relay Framing SDK & CLI (genuine FIPS 203 ML-KEM-1024 + FIPS 204 ML-DSA-87 + AES-256-GCM aligned to NASA LunaNet LNIS v5; minimal 1-dep @noble/post-quantum).",
   "type": "module",
   "license": "Apache-2.0",
   "author": "Syzygy Holdings B.V. & Syzygy Defense, Inc.",
@@ -17,11 +17,14 @@
     "lunanet-bpv7-pqc": "./bin/lunanet-bpv7-pqc.mjs"
   },
   "exports": {
-    ".": "./src/index.mjs"
+    ".": "./src/index.mjs",
+    "./cbor": "./src/cbor.mjs",
+    "./bpv7": "./src/bpv7.mjs"
   },
   "files": [
     "bin/",
     "src/",
+    "action.yml",
     "LICENSE",
     "README.md",
     "SECURITY.md",
@@ -36,18 +39,23 @@
     "lunanet",
     "esa-moonlight",
     "bpv7",
+    "bpsec",
+    "rfc-9171",
+    "rfc-9172",
+    "cbor",
     "ccsds",
     "ml-kem-1024",
     "ml-dsa-87",
     "cnsa-2.0",
-    "optical-relay",
-    "pnt"
+    "optical-relay"
   ],
   "scripts": {
     "test": "node --test test/lunanetBpv7Pqc.test.mjs",
     "selftest": "node bin/lunanet-bpv7-pqc.mjs selftest"
   },
-  "dependencies": {},
+  "dependencies": {
+    "@noble/post-quantum": "^0.8.0"
+  },
   "publishConfig": {
     "access": "public"
   }
